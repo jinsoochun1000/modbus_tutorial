@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>ModbusTutorial</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <!-- 경고 0개를 유지하기 위해 경고가 생기면 빌드를 실패시킨다. -->
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- 이름이 비슷한 NModbus4 계열은 API가 다른 별개의 패키지다. -->
+    <PackageReference Include="NModbus" Version="3.0.83" />
+  </ItemGroup>
+
+</Project>

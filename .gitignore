@@ -1,0 +1,103 @@
+# ==========================================
+# C# / .NET / Visual Studio
+# 솔루션(.sln, .slnx) 파일이 있는 최상위 폴더에 둔다
+# ==========================================
+
+# ---------- 빌드 결과물 ----------
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+publish/
+
+# ---------- Visual Studio ----------
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# ---------- Rider / ReSharper ----------
+.idea/
+*.sln.iml
+_ReSharper*/
+*.DotSettings.user
+
+# ---------- VS Code (공유할 설정만 남김) ----------
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# ---------- NuGet ----------
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+project.lock.json
+
+# ---------- 테스트 / 커버리지 ----------
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+coverage*.json
+coverage*.xml
+
+# ---------- 로그 / 임시 / 진단 파일 ----------
+*.log
+*.binlog
+*.tmp
+*.bak
+*.cache
+*.dmp
+*.diagsession
+*.psess
+*.vsp
+*.vspx
+
+# ---------- 게시 설정 (서버 정보가 들어갈 수 있음) ----------
+*.pubxml
+*.pubxml.user
+*.publishsettings
+
+# ---------- 비밀 정보 ----------
+.env
+.env.*
+!.env.example
+secrets.json
+appsettings.Local.json
+appsettings.*.Local.json
+*.pfx
+*.snk
+*.keystore
+*.jks
+
+# ---------- 앱 패키지 (MAUI / Android / Windows) ----------
+*.apk
+*.aab
+*.msix
+*.msixbundle
+*.msixupload
+*.appx
+*.appxbundle
+AppPackages/
+
+# ---------- 로컬 DB (필요하면 주석 해제) ----------
+# *.db
+# *.db-shm
+# *.db-wal
+# *.sqlite
+# *.sqlite3
+
+# ---------- 운영체제 ----------
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+.DS_Store
